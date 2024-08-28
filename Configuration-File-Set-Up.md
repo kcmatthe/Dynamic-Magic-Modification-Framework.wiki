@@ -3,7 +3,7 @@ DMMF reads each configuration file found within the FrameworkicModificationFrame
 When making your configuration file(s), please ensure that it is named accordingly and placed within the /SKSE/Plugins/DynamicMagicModificationFramework folder. 
 
 # Folder Structure
-
+```
  Data/
  └── SKSE/
      ├── Plugins/
@@ -11,4 +11,4 @@ When making your configuration file(s), please ensure that it is named according
              ├── Mod1_DMMF.json
              ├── Mod2_DMMF.json
              ├── Mod3_DMMF.json
-
+```

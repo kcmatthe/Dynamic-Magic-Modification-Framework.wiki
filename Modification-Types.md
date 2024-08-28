@@ -1,5 +1,16 @@
 This page will discuss the different spell properties that can be modified with DMMF. This will be updated as additional functionality is added to the mod.
 
+Currently the following parameters can be modified:
+* Charge Time*
+* Spell Cost*
+* Spell Magnitude*
+* Casting Resource
+* Magic Item (the spell cast)
+
+*These modifications take the form of overrides, multipliers, and modifiers **
+
+**A modifier refers to adding some value to a numerical parameter, a modification describes an overall change to a spell
+
 # Overrides
 
 Overrides, as their name suggest, allow authors to _override_ a numerical spell property with a new value. 

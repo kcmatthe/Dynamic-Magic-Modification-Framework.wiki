@@ -7,7 +7,7 @@ Currently the following parameters can be modified:
 * Casting Resource
 * Magic Item (the spell cast)
 
-*These modifications take the form of overrides, multipliers, and modifiers **
+*These modifications take the form of [overrides](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Modification-Types#overrides), [multipliers](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Modification-Types#multipliers), and [modifiers](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Modification-Types#modifiers) **
 
 **A modifier refers to adding some value to a numerical parameter, a modification describes an overall change to a spell
 
@@ -48,7 +48,7 @@ Note that each override object must be within an array named "Overrides". The sa
 
 # Multipliers
 
-Multipliers are once again self-explanatory. Multipliers multiply the target parameter by their value. Multipliers (and modifiers) additionally have the ability to utilize functions rather than just static values. Functions are covered in more detail here.
+Multipliers are once again self-explanatory. Multipliers multiply the target parameter by their value. Multipliers (and modifiers) additionally have the ability to utilize functions rather than just static values. [Functions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Functions) are covered in more detail later.
 
 For a given cast instance, any number of multipliers may be applied. If 3 multipliers meet their conditions, all 3 will be applied to the parameter and the parameter will be the result of their cumulative product. 
 
@@ -85,7 +85,7 @@ An example of a multiplier with a static multiplier in json format can be seen b
 ```
 In this example, the charge time of all spells (excludes scrolls and staves) will be multiplied by 2 if their difficulty is Adept or harder. This multiplier has two conditions that must both be true for it to take effect. Again, be sure that your value is a float. If you instead use an integer, the value will not be properly read by the plugin. 
 
-Conditions are discuss in greater detail here.
+[Conditions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Conditions) are discussed in greater detail later.
 
 # Modifiers
 
@@ -177,5 +177,5 @@ In this example, if the currently casted spell is Flames, Frostbite will actuall
 
 For now, the replacement spell must be provided as an editorID. As a result PO3 tweaks is required. In the future, I may support formIDs as well.
 
-Please continue on to learn more specifics about conditions and functions, respectively. 
+Please continue on to learn more specifics about [conditions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Conditions) and [functions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Functions), respectively. 
 

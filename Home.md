@@ -6,6 +6,6 @@ For now, mod authors can interact with DMMF in two way: JSON configuration files
 
 The easiest way will likely be by created one or more JSON configuration files. These will be read upon game start up. As long as you understand JSON formatting (or at least follow the examples provided later in the wiki) you can make and use these config files.
 
-The other option is by using the DMMF_API header in your SKSE plugins. Though more complicated (as you will need to be able to write and SKSE plugin) this does theoretically allow for more complex interactions. It also means settings can be changed while actively playing the game by utilizing things like an MCM menu.
+The other option is by using the DMMF_API header in your SKSE plugins. Though more complicated (as you will need to be able to write an SKSE plugin) this does theoretically allow for more complex interactions. It also means settings can be changed while actively playing the game by utilizing things like an MCM menu.
 
 Please continue onto the other pages to learn more about constructing JSON files and utilizing the SKSE plugin API.

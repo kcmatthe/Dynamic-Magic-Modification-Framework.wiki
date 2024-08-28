@@ -3,4 +3,5 @@
 1. **[Modification Types](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Modification-Types)**
 1. **[Functions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Functions)**
 1. **[Conditions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Conditions)**
+1. **SKSE API**
 

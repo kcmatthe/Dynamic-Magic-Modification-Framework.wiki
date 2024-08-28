@@ -4,12 +4,12 @@ When a condition is added to a modification, that modification will only take ef
 
 Current condition options include:
 
-Spell type (spell vs staff vs scroll)
-Casting type (FF vs Concentration)
-Caster (player vs NPC or individual actor)
-Perk Ownership
-Keywords
-Spell School
-Skill Level
-Spell Difficulty
-Global Variable
+* Spell type (spell vs staff vs scroll)
+* Casting type (FF vs Concentration)
+* Caster (player vs NPC or individual actor)
+* Perk Ownership
+* Keywords
+* Spell School
+* Skill Level
+* Spell Difficulty
+* Global Variable

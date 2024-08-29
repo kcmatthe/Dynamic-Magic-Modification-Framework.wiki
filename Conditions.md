@@ -23,6 +23,7 @@ Current condition options include:
 
 Conditions I plan to add in a near update:
 * **Is Detected**
+* **Is Ritual**
 
 
 Current operators include:

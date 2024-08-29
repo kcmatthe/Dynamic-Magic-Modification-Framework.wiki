@@ -17,13 +17,13 @@ Current condition options include:
 * **Skill Level**
 * **Spell Difficulty**
 * **Global Variable**
-
-Conditions I plan to add in a near update:
-
 * **Is Dual Casting**
 * **Is Sneaking**
+* **Has Active Effect** - not fully tested
+
+Conditions I plan to add in a near update:
 * **Is Detected**
-* **Has Active Effect**
+
 
 Current operators include:
 * **== - equals to**
@@ -156,6 +156,30 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 "condition": "difficulty",
 "operator": "==", "!=", "<", ">", "<=", or ">=",
 "value": any valid float,
+```
+
+### Is Sneaking
+
+```
+"condition": "isSneaking",
+"operator": "==" or "!=",
+"value": true or false,
+```
+
+### Is Dual Casting
+
+```
+"condition": "isDualCasting",
+"operator": "==" or "!=",
+"value": true or false,
+```
+
+### Caster Has Active Effect
+
+```
+"condition": "casterHasEffect",
+"operator": "==" or "!=",
+"value": true or false,
 ```
 
 

@@ -11,18 +11,22 @@ Current condition options include:
 * **Caster** (player vs NPC or individual actor)
 * **Casting slot** (left hand vs right hand)
 * **Perk Ownership**
-* **Keywords**
+* **Keywords** (currently only keywords on the spell, not magic effects)
+* **Targeting Actor** (if currently aimed at an actor)
+* **Location**
+* **Key Pressed** (key pressed while casting spell)
 * **Spell School**
 * **Specific Form (equipped spell)**
 * **Skill Level**
-* **Spell Difficulty**
+* **Spell Difficulty** (novice is 0, apprentice is 25, adept is 50, expert is 75, master is 100)
+* **Light Level** (seems to work, but not thoroughly tested besides checking light vs no light)
 * **Global Variable**
 * **Is Dual Casting**
 * **Is Sneaking**
 * **Has Active Effect** - not fully tested
 
 Conditions I plan to add in a near update:
-* **Is Detected**
+* **Is Detected** - this has proven challenging
 * **Is Ritual**
 
 
@@ -77,14 +81,14 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "magicType",
 "operator": "==" or "!=",
-"value": "spell", "scroll", or "staff",
+"value": "spell", "scroll", or "staff"
 ```
 ### Casting Type
 
 ```
 "condition": "castType",
 "operator": "==" or "!=",
-"value": "FireForget" or "Concentration",
+"value": "FireForget" or "Concentration"
 ```
 
 ### School
@@ -103,12 +107,12 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 "value": "player" or "insert specific editorID",
 ```
 
-### Keyword
+### Keyword (note, this only supports keywords on the spell currently, not magic effects)
 
 ```
 "condition": "keyword",
 "operator": "==" or "!=",
-"value": "insert specific keyword string",
+"value": "insert specific keyword string"
 ```
 
 ### Casting Slot
@@ -124,7 +128,7 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "perk",
 "operator": "==" or "!=",
-"value": "insert specific perk editorID",
+"value": "insert specific perk editorID"
 ```
 
 ### Global Variable
@@ -133,14 +137,40 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 "condition": "global",
 "conditionDetail": "insert specific global variable editorID",
 "operator": "==", "!=", "<", ">", "<=", or ">=",
-"value": "spell", "scroll", or "staff",
+"value": any valid float
 ```
+
+### Location
+
+```
+"condition": "location",
+"conditionDetail": "insert specific location editorID", //note, this should be of type BGSLocation (Location in xedit)
+"operator": "==", "!=", "<", ">", "<=", or ">=",
+"value": location editorID
+```
+
+### Targeting Actor
+
+```
+"condition": "targetingActor",
+"operator": "==", "!=", 
+"value": true or false
+```
+
+### Key Pressed
+
+```
+"condition": "keyPress",
+"operator": "==", //operator doesn't actually matter here 
+"value": a valid dxscan code (type int)
+```
+
 ### Specific Form (equipped spell)
 
 ```
 "condition": "form",
 "operator": "==" or "!=", 
-"value": "insert specific form editorID",
+"value": "insert specific form editorID"
 ```
 
 ### Skill Level
@@ -148,7 +178,7 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "skill",
 "operator": "==", "!=", "<", ">", "<=", or ">=",
-"value": any valid float,
+"value": any valid float
 ```
 
 ### Spell Difficulty
@@ -156,7 +186,22 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "difficulty",
 "operator": "==", "!=", "<", ">", "<=", or ">=",
-"value": any valid float,
+"value": any valid float
+```
+### Light Level (experimental)
+
+```
+"condition": "lightLevel",
+"operator": "==", "!=", "<", ">", "<=", or ">=",
+"value": any valid float
+```
+
+### Actor Value / Actor Value Percent (currently supports magicka, stamina, or health)
+
+```
+"condition": "magicka" or "magickaPercent" ...,
+"operator": "==", "!=", "<", ">", "<=", or ">=",
+"value": any valid float //note, percentages consider the % not decimal i.e. 0.75 is 75 (as in 75%) calculated as 100 * current actor value / actor value total
 ```
 
 ### Is Sneaking
@@ -179,6 +224,7 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 
 ```
 "condition": "casterHasEffect",
+"conditionDetail": "insert specific effect editorID",
 "operator": "==" or "!=",
 "value": true or false,
 ```

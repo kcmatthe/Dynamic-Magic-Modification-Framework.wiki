@@ -19,7 +19,7 @@ Current condition options include:
 * **Specific Form (equipped spell)**
 * **Skill Level**
 * **Spell Difficulty** (novice is 0, apprentice is 25, adept is 50, expert is 75, master is 100)
-* **Light Level** (seems to work, but not thoroughly tested besides checking light vs no light)
+* **Light Level** (Scales from 0 to 255. May depend on your mods. In vanilla, outside during the day is >200. Nighttime with a clear sky is ~130)
 * **Global Variable**
 * **Is Dual Casting**
 * **Is Sneaking**

@@ -229,4 +229,13 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 "value": true or false,
 ```
 
+### Caster Has Active Effect With Keyword
+
+```
+"condition": "casterHasEffectWithKeyword",
+"conditionDetail": "insert specific keyword EditorID",
+"operator": "==" or "!=",
+"value": true or false,
+```
+
 

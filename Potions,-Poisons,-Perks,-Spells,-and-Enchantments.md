@@ -7,7 +7,7 @@ This is achieved by adding one of the following keywords to the magic effect:
 * **_DMMF_KYWD_PositiveCastTimeMult** - Reduces Casting Time
 * **_DMMF_KYWD_NegativeCastTimeMul**t - Increases Casting Time
 * **_DMMF_KYWD_PositiveCostMult** - makes casting cost cheaper
-* **_DMMF_KYWD_NegativeCostMult **- makes casting cost more expensive
+* **_DMMF_KYWD_NegativeCostMult** - makes casting cost more expensive
 * **_DMMF_KYWD_HealthResource** - changes the primary casting resource to Health
 * **_DMMF_KYWD_StaminaResource** - changes the primary casting resource to Stamina
 * **_DMMF_KYWD_MagickaResource** - changes the primary casting resource to Magicka

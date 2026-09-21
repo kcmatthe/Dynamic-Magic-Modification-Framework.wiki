@@ -4,4 +4,4 @@
 1. **[Functions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Functions)**
 1. **[Conditions](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Conditions)**
 1. **[SKSE API](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/SKSE-API)**
-
+1. **[Custom Potions, Poisons, Perks, Spells, and Enchantments](https://github.com/kcmatthe/Dynamic-Magic-Modification-Framework/wiki/Potions,-Poisons,-Perks,-Spells,-and-Enchantments)**

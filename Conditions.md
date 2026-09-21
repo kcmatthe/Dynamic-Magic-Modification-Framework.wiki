@@ -13,7 +13,7 @@ Current condition options include:
 * **Perk Ownership**
 * **Keywords** (currently only keywords on the spell, not magic effects)
 * **Targeting Actor** (if currently aimed at an actor)
-* **Location**
+* **Location** (BGSLocation)
 * **Key Pressed** (key pressed while casting spell)
 * **Spell School**
 * **Specific Form (equipped spell)**
@@ -23,7 +23,8 @@ Current condition options include:
 * **Global Variable**
 * **Is Dual Casting**
 * **Is Sneaking**
-* **Has Active Effect** - not fully tested
+* **Has Active Effect** (Checks if casting actor has a given active effect)
+* **Has Active Effect With Keyword** (Check if casting actor has an active effect with the given keyword)
 
 Conditions I plan to add in a near update:
 * **Is Detected** - this has proven challenging
@@ -46,6 +47,7 @@ A `conditionalOperator` can also be defined when using multiple conditions. By d
 
 Each condition object is structured as follows:
 * **condition type**
+* **conditionDetail** (optional; needed for certain conditions)
 * **operator**
 * **value**
 
@@ -145,8 +147,8 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "location",
 "conditionDetail": "insert specific location editorID", //note, this should be of type BGSLocation (Location in xedit)
-"operator": "==", "!=", "<", ">", "<=", or ">=",
-"value": location editorID
+"operator": "==", "!=", 
+"value": true or false
 ```
 
 ### Targeting Actor
@@ -193,7 +195,7 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 ```
 "condition": "lightLevel",
 "operator": "==", "!=", "<", ">", "<=", or ">=",
-"value": any valid float
+"value": any valid float //note, light level is always a value between 0 and 255
 ```
 
 ### Actor Value / Actor Value Percent (currently supports magicka, stamina, or health)

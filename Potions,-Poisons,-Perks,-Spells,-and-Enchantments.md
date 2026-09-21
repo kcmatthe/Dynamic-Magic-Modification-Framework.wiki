@@ -2,6 +2,8 @@ Added in version 2.0.0, DMMF now supports custom potions, poisons, perks, spells
 
 Essentially, anything object which applies a magic effect to the caster can be used to alter the casting time, cost, or casting resource.
 
+These work similarly to the Has Active Effect and Has Active Effect With Keyword conditions. However, as these use the effect's magnitude rather than a constant float set by the configuration file, they should scale with skills, perks, and other magic effects as any other spell, perk, potion, or enchantment. 
+
 This is achieved by adding one of the following keywords to the magic effect:
 
 * **_DMMF_KYWD_PositiveCastTimeMult** - Reduces Casting Time

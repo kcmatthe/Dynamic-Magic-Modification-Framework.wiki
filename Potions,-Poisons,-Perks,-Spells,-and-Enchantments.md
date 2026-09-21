@@ -4,19 +4,19 @@ Essentially, anything object which applies a magic effect to the caster can be u
 
 This is achieved by adding one of the following keywords to the magic effect:
 
-* _DMMF_KYWD_PositiveCastTimeMult - Reduces Casting Time
-* _DMMF_KYWD_NegativeCastTimeMult - Increases Casting Time
-* _DMMF_KYWD_PositiveCostMult - makes casting cost cheaper
-* _DMMF_KYWD_NegativeCostMult - makes casting cost more expensive
-* _DMMF_KYWD_HealthResource - changes the primary casting resource to Health
-* _DMMF_KYWD_StaminaResource - changes the primary casting resource to Stamina
-* _DMMF_KYWD_MagickaResource - changes the primary casting resource to Magicka
+* **_DMMF_KYWD_PositiveCastTimeMult** - Reduces Casting Time
+* **_DMMF_KYWD_NegativeCastTimeMul**t - Increases Casting Time
+* **_DMMF_KYWD_PositiveCostMult** - makes casting cost cheaper
+* **_DMMF_KYWD_NegativeCostMult **- makes casting cost more expensive
+* **_DMMF_KYWD_HealthResource** - changes the primary casting resource to Health
+* **_DMMF_KYWD_StaminaResource** - changes the primary casting resource to Stamina
+* **_DMMF_KYWD_MagickaResource** - changes the primary casting resource to Magicka
 
 For positive keywords, a multiplier is added equal to 1 - (the effect's magnitude / 100). This should always be between 0 and 1. If you want to reduce the casting time by 50% (cast the spell 2 times faster), set the magnitude of the effect to 50. A magnitude of 100 would reduce the casting cost to 0. 
 
 For negative keywords, a multiplier is added equal to 1 + (the effect's magnitude / 100). This should always be > 0. If you want to increase the casting time by 100% (cast the spell 2 times slower), set the magnitude of the effect to 100.
 
-Example magic effects are included in the Dynamic Magic Modification Framework.esp.
+**Example magic effects are included in the Dynamic Magic Modification Framework.esp.**
 
 ## Potions:
 

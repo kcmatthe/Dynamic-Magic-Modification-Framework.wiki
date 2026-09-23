@@ -48,7 +48,7 @@ Create a magic effect:
 * Duration controls how long the effect lasts
 * For resources, magnitude does not matter
 
-Create a perk that adds a constant ability. The constant ability should have the magic effect.
+Create a perk that adds a constant ability. The constant ability should have the magic effect. You can probably add similar functionality by just using
 
 ## Spells:
 
@@ -69,3 +69,13 @@ Create a magic effect:
 * For resources, magnitude does not matter
 
 Create an enchantment and add the effect. Add it to an armor piece. 
+
+## Examples:
+
+I have included a couple of examples in the Dynamic Magic Modification Framework.esp.
+
+These include a cast time potion (Philter of Quick Casting), a cast time poison (Lingering Poison of Sluggish Casting), a health resource potion (Philter of Blood Mage), and an enchantment (Circlet of Quick Casting). 
+
+To test these out yourself, you can use the console to add them to your character. FEXX0807, FEXX081D, FEXX081E, FEXX0810. 
+
+I plan to release a full mod adding alchemy and enchanting effects soon. I'll link that as an example when I do.

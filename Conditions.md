@@ -13,6 +13,7 @@ Current condition options include:
 * **Perk Ownership**
 * **Keywords** (currently only keywords on the spell, not magic effects)
 * **Targeting Actor** (if currently aimed at an actor)
+* **Targeting Ref** (if currently aimed at a particular ref, meant for specific NPCs)
 * **Location** (BGSLocation)
 * **Key Pressed** (key pressed while casting spell)
 * **Spell School**
@@ -155,6 +156,15 @@ Of course, if you want to make really complex conditions, an SKSE plugin may ult
 
 ```
 "condition": "targetingActor",
+"operator": "==", "!=", 
+"value": true or false
+```
+
+### Targeting Actor
+
+```
+"condition": "targetingRef",
+"conditionDetail": "insert specific ref editorID",
 "operator": "==", "!=", 
 "value": true or false
 ```
